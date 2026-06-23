@@ -1,0 +1,9 @@
+FLOOD REPORT - 002
+
+District: Vijayawada
+Rainfall: 180 mm
+River Level: 8.2 m
+Flood Risk: Medium
+
+Recommendation:
+Monitor local drainage

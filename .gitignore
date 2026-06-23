@@ -1,0 +1,77 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environments
+venv/
+env/
+.venv/
+
+# Distribution
+build/
+dist/
+*.egg-info/
+
+# Logs
+*.log
+logs/
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Environment
+.env
+.env.local
+
+# Models
+backend/models/*.pkl
+
+# Reports
+data/reports/**/*.pdf
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# VS Code
+.vscode/
+
+# JetBrains
+.idea/
+
+# macOS
+.DS_Store
+
+# Node
+frontend/node_modules/
+
+# Vite
+frontend/dist/
+
+# Coverage
+coverage/
+
+# Temporary Files
+*.tmp
+*.temp
+
+# Cache
+.cache/
+
+# Generated Files
+*.bak
+*.swp
+
+# Docker
+docker-data/
+
+# OS Files
+Thumbs.db
+Desktop.ini

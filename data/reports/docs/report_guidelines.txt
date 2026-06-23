@@ -1,0 +1,6 @@
+Report Guidelines
+
+1. Use latest climate data
+2. Verify predictions
+3. Include district details
+4. Export final reports

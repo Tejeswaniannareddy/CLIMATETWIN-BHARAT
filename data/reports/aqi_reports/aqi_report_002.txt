@@ -1,0 +1,10 @@
+AQI REPORT - 002
+
+City: Delhi
+AQI: 220
+Category: Very Unhealthy
+Status: Critical pollution
+
+Recommendation:
+- Stay indoors
+- Limit vehicle usage

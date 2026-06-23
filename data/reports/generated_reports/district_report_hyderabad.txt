@@ -1,0 +1,9 @@
+District Report - Hyderabad
+
+Flood Risk: High
+Drought Risk: Low
+Heatwave Risk: Medium
+AQI: 165
+
+Recommendation:
+Monitor rainfall and air quality.

@@ -1,0 +1,6 @@
+[INFO] System Started
+[INFO] Flood Model Loaded
+[INFO] Drought Model Loaded
+[INFO] Heatwave Model Loaded
+[INFO] AQI Model Loaded
+[INFO] Dashboard Running

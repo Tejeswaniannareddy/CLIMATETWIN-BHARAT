@@ -1,0 +1,12 @@
+Create an Excel file with columns:
+
+District
+Flood Risk
+Drought Risk
+Heatwave Risk
+AQI
+
+Sample Data:
+Hyderabad | High | Low | Medium | 165
+Delhi | Medium | Low | High | 220
+Mumbai | Low | Low | Medium | 110

@@ -1,0 +1,6 @@
+DROUGHT REPORT - 001
+
+District: Anantapur
+Rainfall Deficit: 42%
+Soil Moisture: Low
+Risk: High

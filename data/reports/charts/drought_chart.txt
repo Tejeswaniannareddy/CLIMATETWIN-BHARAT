@@ -1,0 +1,2 @@
+Drought Risk Chart Placeholder
+Shows drought severity based on temperature, rainfall deficit, and humidity.

@@ -1,0 +1,2 @@
+Heatwave Risk Chart Placeholder
+Shows heatwave intensity using temperature, humidity, and wind speed.

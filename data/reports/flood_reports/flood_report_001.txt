@@ -1,0 +1,9 @@
+FLOOD REPORT - 001
+
+District: Hyderabad
+Rainfall: 230 mm
+River Level: 9.5 m
+Flood Risk: High
+
+Recommendation:
+Immediate evacuation if river rises

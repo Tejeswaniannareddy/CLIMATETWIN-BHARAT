@@ -1,0 +1,4 @@
+district,flood_risk,drought_risk,heatwave_risk,aqi
+Hyderabad,High,Low,Medium,165
+Delhi,Medium,Low,High,220
+Mumbai,Low,Low,Medium,110

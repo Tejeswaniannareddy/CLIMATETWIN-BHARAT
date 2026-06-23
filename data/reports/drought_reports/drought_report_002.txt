@@ -1,0 +1,6 @@
+DROUGHT REPORT - 002
+
+District: Kurnool
+Rainfall Deficit: 35%
+Soil Moisture: Medium
+Risk: Moderate

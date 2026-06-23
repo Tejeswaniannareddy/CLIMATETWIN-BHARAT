@@ -1,0 +1,27 @@
+ClimateTwin-Bharat
+
+ISRO Hackathon Project
+
+Team:
+ClimateTwin-Bharat Team
+
+Problem Statement:
+AI-powered Climate Digital Twin for India
+
+Features:
+- Flood Prediction
+- Drought Prediction
+- Heatwave Prediction
+- AQI Monitoring
+- Climate Risk Reports
+- Interactive Dashboard
+
+Technology Stack:
+Frontend: React.js
+Backend: Flask/FastAPI
+Machine Learning: Scikit-Learn
+Visualization: Matplotlib, Seaborn
+Database: CSV / JSON
+
+Status:
+Prototype Completed

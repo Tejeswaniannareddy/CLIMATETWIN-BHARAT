@@ -1,0 +1,7 @@
+Monthly AQI Summary
+
+Hyderabad: Moderate
+Delhi: Severe
+Mumbai: Unhealthy
+Chennai: Moderate
+Bengaluru: Good

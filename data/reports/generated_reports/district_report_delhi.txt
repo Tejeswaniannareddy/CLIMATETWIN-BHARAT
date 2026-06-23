@@ -1,0 +1,9 @@
+District Report - Delhi
+
+Flood Risk: Medium
+Drought Risk: Low
+Heatwave Risk: High
+AQI: 220
+
+Recommendation:
+Issue pollution advisories.

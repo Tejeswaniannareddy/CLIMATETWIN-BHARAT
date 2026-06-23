@@ -1,0 +1,6 @@
+HEATWAVE REPORT - 001
+
+City: Nagpur
+Temperature: 46°C
+Humidity: 22%
+Risk: High

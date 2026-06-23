@@ -1,0 +1,14 @@
+{
+  "notifications": [
+    {
+      "id": 1,
+      "title": "Flood Alert",
+      "severity": "High"
+    },
+    {
+      "id": 2,
+      "title": "Heatwave Alert",
+      "severity": "Medium"
+    }
+  ]
+}

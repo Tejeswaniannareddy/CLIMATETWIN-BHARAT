@@ -1,0 +1,19 @@
+ClimateTwin-Bharat Summary
+
+Flood Risk Areas:
+- Hyderabad
+- Vijayawada
+
+Drought Risk Areas:
+- Anantapur
+- Kurnool
+
+Heatwave Risk Areas:
+- Nagpur
+- Hyderabad
+
+AQI Alert Cities:
+- Delhi
+- Hyderabad
+
+System Status: Active

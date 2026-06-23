@@ -1,0 +1,9 @@
+District Report - Mumbai
+
+Flood Risk: Low
+Drought Risk: Low
+Heatwave Risk: Medium
+AQI: 110
+
+Recommendation:
+Continue monitoring weather conditions.

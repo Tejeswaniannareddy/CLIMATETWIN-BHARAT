@@ -1,0 +1,10 @@
+AQI REPORT - 001
+
+City: Hyderabad
+AQI: 165
+Category: Unhealthy
+Status: Pollution levels rising
+
+Recommendation:
+- Avoid outdoor exercise
+- Use masks

@@ -1,0 +1,8 @@
+Heatwave Summary Report
+
+Cities:
+- Nagpur
+- Hyderabad
+
+Peak Temperature:
+46°C

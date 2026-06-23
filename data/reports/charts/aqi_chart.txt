@@ -1,0 +1,2 @@
+AQI Trend Chart Placeholder
+Shows AQI variation based on PM2.5, PM10, NO2, and SO2.

@@ -1,0 +1,2 @@
+Flood Risk Chart Placeholder
+Shows flood risk trends based on rainfall, river level, and soil moisture.

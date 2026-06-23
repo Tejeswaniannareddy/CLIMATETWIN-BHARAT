@@ -1,0 +1,52 @@
+version: "3.9"
+
+services:
+
+  backend:
+    container_name: climatetwin_backend
+
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+
+    ports:
+      - "8000:8000"
+
+    env_file:
+      - .env
+
+    volumes:
+      - ./:/app
+
+    restart: unless-stopped
+
+    command: >
+      uvicorn backend.app:app
+      --host 0.0.0.0
+      --port 8000
+      --reload
+
+  frontend:
+    container_name: climatetwin_frontend
+
+    build:
+      context: .
+      dockerfile: frontend/Dockerfile
+
+    ports:
+      - "5173:5173"
+
+    depends_on:
+      - backend
+
+    volumes:
+      - ./frontend:/frontend
+
+    restart: unless-stopped
+
+    command: >
+      npm run dev -- --host 0.0.0.0
+
+networks:
+  default:
+    name: climatetwin_network

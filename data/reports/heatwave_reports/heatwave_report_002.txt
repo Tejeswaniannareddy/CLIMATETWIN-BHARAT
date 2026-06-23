@@ -1,0 +1,6 @@
+HEATWAVE REPORT - 002
+
+City: Hyderabad
+Temperature: 43°C
+Humidity: 28%
+Risk: Medium
